@@ -1,1 +1,1 @@
-Welcome to the Magrathea wiki!
+Welcome to the Magrathea wiki! Here you'll find more detailed information about using the tools provided in this repo. Check the sidebar to get started.
