@@ -1,5 +1,4 @@
-# Claim Code Generator
-## Getting Started
+# High Level
 
 1. Modify [the HTML](https://github.com/littlelark/magrathea/blob/master/claim-code-generator/claim-code-generator.html) to ask for the specific fields you need
 2. Modify [the Javascript](https://github.com/littlelark/magrathea/blob/master/claim-code-generator/claim-code-generator.js) to build the HTML custom to your site's claims
